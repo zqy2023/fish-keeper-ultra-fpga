@@ -1,0 +1,2 @@
+PASS tb_controller checks=40
+tb_controller.v:208: $finish called at 22276000 (1ps)

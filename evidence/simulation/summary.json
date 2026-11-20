@@ -1,0 +1,40 @@
+{
+  "built_at_utc": "2026-11-20T15:30:35.506267+00:00",
+  "scope": "digital Verilog simulation of the restored Fish Keeper Ultra design",
+  "simulator": "Icarus Verilog version 13.0 (stable) (v13_0)",
+  "status": "PASS",
+  "tests": [
+    {
+      "case": "tb_controller",
+      "status": "PASS"
+    },
+    {
+      "case": "tb_sensors",
+      "status": "PASS"
+    },
+    {
+      "case": "tb_integration",
+      "status": "PASS"
+    },
+    {
+      "case": "tb_oled_controls",
+      "status": "PASS"
+    }
+  ],
+  "sha256": {
+    "models/sensor_models.v": "b2b2af168d5bc3dc64f25c22e6a14bf5160fb53aa63436413ac7ceff4b261622",
+    "restored/BH1750_CTRL.v": "7a0b7fb5f7fbc135a97bcc5c0d6486e2ac7d94511487087fa2b3caf8107ee4f6",
+    "restored/bcd_8421.v": "44e50b1ff680a66a861deb3ac31b7c0dddf82dd5ebaef394053ad8925e6bd93b",
+    "restored/ctrl.v": "404993387b012a78fde064dc2afc874a23fd06c59b3356a25e0ba029f7578eb0",
+    "restored/ds18b20_dri.v": "7fec075080d2df7c82e96351b146ab664874c5ce6494a3c95795b8e81662212a",
+    "restored/fpga_oled_clock_top.v": "06d0563708c311be8eadfc290a465413f1d1faf756d1a7c9cd6256b78353fe5e",
+    "restored/key_filter.v": "cf1f87cc9f761f4f0f3cfb0c00c537329024c2f6be9048cc161c7c37d9d5200b",
+    "restored/key_filter_.v": "294082a5880f88662ead323b4785c8af453d06cc1488c3112a76ec4d343f7775",
+    "restored/oled/cs13.v": "2e8ef8048c791e04b7eeae85b89a2f85a3e58080391cbaa30623dfa4245291b6",
+    "restored/uart_byte_tx.v": "1210bef2f149ab4de2baec8fd873f8f74b5fadeb98317ec86d29413a32f59b47",
+    "tb_controller.v": "7d5478a1a1554156b3c08f59273bfebd5fd9dfb5f9aca94c2755f416ebe27d63",
+    "tb_integration.v": "fea6bd20adb6cd3b388874da3d27fad7a2e726ea540e48378377ec0119e9cc84",
+    "tb_oled_controls.v": "edc6f16b27b1c35da8b159bd06967cbc781e9844aff3ba4832f5765f0fddf20b",
+    "tb_sensors.v": "d8ae51d758bfb7cdd0e5afd33e405cc773bf242c2b5b80ba90fdfae5e1d302ae"
+  }
+}

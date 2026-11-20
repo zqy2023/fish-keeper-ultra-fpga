@@ -1,0 +1,2 @@
+PASS tb_integration full pin path; OLED decoded 24.0 C / 00050 lux / stale dashes; float, heater and link-loss responses
+tb_integration.v:163: $finish called at 206883500 (1ns)

@@ -1,0 +1,2 @@
+PASS tb_oled_controls OLED stale visibility, temperature 24.2 C, lux 12000, configured 5MHz maximum, active-low blank/show keys
+tb_oled_controls.v:40: $finish called at 63178350 (1ns)

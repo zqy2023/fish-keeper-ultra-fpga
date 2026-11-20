@@ -1,0 +1,10 @@
+/build/
+/fishkeeper_sim_*/
+/project/db/
+/project/incremental_db/
+/project/output_files/
+__pycache__/
+*.py[cod]
+*.vvp
+*.vcd
+*.sof

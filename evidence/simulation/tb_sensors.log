@@ -1,0 +1,2 @@
+PASS tb_sensors BH1750=2(100/200lux,stuck/NACK/retry/stretch) DS18B20=2(+26.5/-5.5C,missing/CRC/all-zero reject)
+tb_sensors.v:105: $finish called at 154053000 (1ns)
